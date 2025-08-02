@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Add_Professional">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="20dp"
+                    android:src="@drawable/reg_seller_vector_icon"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/acme"
+                    android:gravity="center"
+                    android:text="Add Professional"
+                    android:textColor="#000"
+                    android:textSize="22dp"
+                    android:layout_marginTop="30dp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/imageView2" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="30dp"
+                android:layout_marginLeft="30dp"
+                android:orientation="vertical"
+                android:layout_marginTop="20dp">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Professional Name :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtproffessionalname"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawableStart="@drawable/seller_icon"
+                            android:drawablePadding="10dp"
+                            android:maxLines="1"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="Enter professional name"
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_proffessionalname"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid proffessional name"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Mobile Number :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtmobilenumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawableStart="@drawable/mobilenumber_icon"
+                            android:drawablePadding="10dp"
+                            android:maxLines="1"
+                            android:maxLength="10"
+                            android:inputType="numberDecimal"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="Mobile Number"
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_mobilenumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid mobile number"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Email Address :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtemailaddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawableStart="@drawable/email_icon"
+                            android:drawablePadding="10dp"
+                            android:maxLines="1"
+                            android:inputType="textEmailAddress"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="Email Address"
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_emailaddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid email address"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Address :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtaddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="100dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawablePadding="10dp"
+                            android:gravity="start"
+                            android:inputType="text"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="Address ... "
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_address"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid Address"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Date Of Birth :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <Button
+                            android:id="@+id/txtdobdatepicker"
+                            android:layout_width="match_parent"
+                            android:layout_height="52dp"
+                            android:layout_gravity="center_vertical"
+                            android:gravity="left"
+                            android:backgroundTint="#fff"
+                            android:drawableStart="@drawable/date_icon"
+                            android:drawablePadding="10dp"
+                            android:maxLines="1"
+                            android:textColor="#000"
+                            android:inputType="datetime"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="DD/MM/YYYY"
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_dateofbirth"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid DOB"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Gender"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            <RadioGroup
+                                android:id="@+id/radiogroup"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+                                <RadioButton
+                                    android:id="@+id/rdomale"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Male"
+                                    android:checked="true"
+                                    android:textSize="17dp"
+                                    android:padding="10dp"/>
+                                <RadioButton
+                                    android:id="@+id/rdofemale"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Female"
+                                    android:textSize="17dp"
+                                    android:layout_marginLeft="20dp"
+                                    android:padding="10dp"/>
+                            </RadioGroup>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="7dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Degree :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtproffessionaldegree"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawableStart="@drawable/business_icon"
+                            android:drawablePadding="10dp"
+                            android:maxLines="1"
+                            android:inputType="text"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="Educational degree"
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_proffessionaldegree"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid degree"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Occupation :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtoccupation"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawableStart="@drawable/bank_icon"
+                            android:drawablePadding="10dp"
+                            android:maxLines="1"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="occupation"
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_occupation"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid occupation"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Description :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtdescription"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawableStart="@drawable/account_icon"
+                            android:drawablePadding="10dp"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="description ..."
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_description"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid account number"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="4dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/abeezee"
+                            android:text="Experience :"
+                            android:textColor="#000"
+                            android:textSize="16dp" />
+
+                        <EditText
+                            android:id="@+id/txtexperience"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/input_black_border"
+                            android:drawableStart="@drawable/ifsccode_icon"
+                            android:drawablePadding="10dp"
+                            android:maxLines="1"
+                            android:inputType="numberDecimal"
+                            android:fontFamily="@font/abeezee"
+                            android:hint="Experience (*Years)"
+                            android:padding="10dp"
+                            android:textSize="16dp" />
+                        <TextView
+                            android:id="@+id/err_experience"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="* invalid experience"
+                            android:textSize="12dp"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:textColor="#B10000"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/btnaddproffessional"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginRight="25dp"
+                    android:layout_marginBottom="30dp"
+                    android:backgroundTint="#00062E"
+                    android:elevation="100dp"
+                    app:cardCornerRadius="10dp"
+                    app:layout_constraintTop_toBottomOf="@+id/textView2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/acme"
+                        android:gravity="center"
+                        android:text="Add Professional"
+                        android:textColor="#fff"
+                        android:textSize="20dp"
+                        android:textStyle="bold" />
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

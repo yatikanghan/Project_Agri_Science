@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "785844564629",
+    "project_id": "agri-science-8fe77",
+    "storage_bucket": "agri-science-8fe77.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785844564629:android:6a00a91f30b1b8b40ea19c",
+        "android_client_info": {
+          "package_name": "com.anghan.agriscience"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "785844564629-5nbcshpqflfli5t4uat3aa7b6k7lnct8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgC7z7kIwRGEtylYEj1iFDLL3btulW8dU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "785844564629-5nbcshpqflfli5t4uat3aa7b6k7lnct8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Order_addressform">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <androidx.cardview.widget.CardView
+                android:id="@+id/txtprodcard"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#F4F4F4"
+                app:cardCornerRadius="10dp"
+                android:layout_marginRight="12dp"
+                android:layout_marginLeft="12dp"
+                android:layout_marginTop="15dp"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:layout_editor_absoluteX="15dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="10dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="2"
+                        android:orientation="vertical">
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/txtprodimage"
+                            android:layout_width="match_parent"
+                            android:layout_height="130dp"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/product_sample"
+                            app:riv_border_color="#9E9E9E"
+                            app:riv_border_width="1dp"
+                            app:riv_corner_radius="10dp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txtprodtitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="15dp"
+                            android:layout_marginTop="12dp"
+                            android:layout_marginRight="20dp"
+                            android:fontFamily="@font/acme"
+                            android:maxLines="2"
+                            android:text="Product title is here to define"
+                            android:textColor="#000"
+                            android:textSize="20dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/txtprodbrand"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="15dp"
+                            android:layout_marginBottom="1dp"
+                            android:text="Brand name"
+                            android:textColor="#5E5E5E"
+                            android:textSize="12dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <LinearLayout
+                            android:id="@+id/qtylayy"
+                            android:layout_width="wrap_content"
+                            android:layout_height="20dp"
+                            android:orientation="horizontal"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/producttitletxt">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="15dp"
+                                android:layout_marginBottom="1dp"
+                                android:fontFamily="@font/acme"
+                                android:text="Qty :"
+                                android:textColor="#000"
+                                android:textSize="16dp" />
+
+                            <TextView
+                                android:id="@+id/txtorderqty"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="15dp"
+                                android:layout_marginBottom="1dp"
+                                android:fontFamily="@font/acme"
+                                android:text="1"
+                                android:textColor="#000"
+                                android:textSize="16dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                        </LinearLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/constraintLayout4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/lblprice">
+
+                            <TextView
+                                android:id="@+id/lblprice"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="15dp"
+                                android:layout_marginBottom="1dp"
+                                android:fontFamily="@font/acme"
+                                android:text="Total Price :"
+                                android:textColor="#000"
+                                android:textSize="16dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <TextView
+                                android:id="@+id/txtprice"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="15dp"
+                                android:gravity="center"
+                                android:text="₹ 500"
+                                android:textColor="#0B003A"
+                                android:textSize="15dp"
+                                android:textStyle="bold"
+                                app:layout_constraintStart_toEndOf="@+id/lblprice"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout
+                android:id="@+id/linearLayout4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical"
+                app:layout_constraintTop_toBottomOf="@+id/txtprodcard">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="21dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginRight="20dp"
+                    android:maxLines="2"
+                    android:text="Mobile no."
+                    android:textColor="#000"
+                    android:textSize="15dp" />
+
+                <EditText
+                    android:id="@+id/txtphone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginRight="20dp"
+                    android:inputType="numberDecimal"
+                    android:background="@drawable/input_black_border_background"
+                    android:hint="Phone Number"
+                    android:maxLines="1"
+                    android:padding="10dp" />
+                <TextView
+                    android:id="@+id/errphone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="*invalid detail"
+                    android:textSize="13dp"
+                    android:layout_marginBottom="3dp"
+                    android:textColor="#9E0000"
+                    android:visibility="invisible"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginRight="20dp"
+                    android:layout_marginLeft="20dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    android:fontFamily="@font/acme"
+                    android:maxLines="2"
+                    android:text="Address :"
+                    android:textColor="#000"
+                    android:textSize="20dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="21dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginRight="20dp"
+                    android:maxLines="2"
+                    android:text="House No. , Building name"
+                    android:textColor="#000"
+                    android:textSize="15dp" />
+
+                <EditText
+                    android:id="@+id/txtaddressline1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginRight="20dp"
+                    android:background="@drawable/input_black_border_background"
+                    android:hint="house no. / building name"
+                    android:maxLines="1"
+                    android:padding="10dp" />
+                <TextView
+                    android:id="@+id/erradd1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="*invalid detail"
+                    android:textSize="13dp"
+                    android:layout_marginBottom="3dp"
+                    android:textColor="#9E0000"
+                    android:visibility="invisible"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginRight="20dp"
+                    android:layout_marginLeft="20dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="21dp"
+                    android:layout_marginRight="20dp"
+                    android:maxLines="2"
+                    android:text="Landmark. , Area "
+                    android:textColor="#000"
+                    android:textSize="15dp" />
+
+                <EditText
+                    android:id="@+id/txtaddressline2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginRight="20dp"
+                    android:background="@drawable/input_black_border_background"
+                    android:hint="Landmark / area"
+                    android:maxLines="1"
+                    android:padding="10dp" />
+                <TextView
+                    android:id="@+id/erradd2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="*invalid detail"
+                    android:textSize="13dp"
+                    android:layout_marginBottom="3dp"
+                    android:textColor="#9E0000"
+                    android:visibility="invisible"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginRight="20dp"
+                    android:layout_marginLeft="20dp"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="15dp"
+                            android:layout_marginRight="20dp"
+                            android:maxLines="2"
+                            android:text="City "
+                            android:textColor="#000"
+                            android:textSize="15dp" />
+
+                        <EditText
+                            android:id="@+id/txtcity"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="15dp"
+                            android:layout_marginTop="3dp"
+                            android:layout_marginRight="20dp"
+                            android:background="@drawable/input_black_border_background"
+                            android:hint="city"
+                            android:maxLines="1"
+                            android:padding="10dp" />
+                        <TextView
+                            android:id="@+id/erraddcity"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="*invalid detail"
+                            android:textSize="13dp"
+                            android:layout_marginBottom="3dp"
+                            android:textColor="#9E0000"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:layout_marginRight="20dp"
+                            android:layout_marginLeft="20dp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="20dp"
+                            android:maxLines="2"
+                            android:text="Pincode : "
+                            android:textColor="#000"
+                            android:textSize="15dp" />
+
+                        <EditText
+                            android:id="@+id/txtpincode"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:layout_marginRight="20dp"
+                            android:background="@drawable/input_black_border_background"
+                            android:hint="pincode"
+                            android:inputType="numberDecimal"
+                            android:maxLines="1"
+                            android:padding="10dp" />
+                        <TextView
+                            android:id="@+id/erraddpincode"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="*invalid detail"
+                            android:textSize="13dp"
+                            android:layout_marginBottom="3dp"
+                            android:textColor="#9E0000"
+                            android:visibility="invisible"
+                            android:fontFamily="@font/acme"
+                            android:layout_marginRight="20dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="21dp"
+                    android:layout_marginRight="20dp"
+                    android:maxLines="2"
+                    android:text="State"
+                    android:textColor="#000"
+                    android:textSize="15dp" />
+
+                <EditText
+                    android:id="@+id/txtstate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginRight="20dp"
+                    android:background="@drawable/input_black_border_background"
+                    android:hint="your state"
+                    android:maxLines="1"
+                    android:padding="10dp" />
+                <TextView
+                    android:id="@+id/errstate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="*invalid detail"
+                    android:textSize="13dp"
+                    android:layout_marginBottom="3dp"
+                    android:textColor="#9E0000"
+                    android:visibility="invisible"
+                    android:fontFamily="@font/acme"
+                    android:layout_marginRight="20dp"
+                    android:layout_marginLeft="20dp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnnexttopayment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:paddingRight="32dp"
+                android:paddingLeft="32dp"
+                android:layout_marginTop="50dp"
+                android:text="Order Proceed  >>"
+                android:drawableLeft="@drawable/white_shop_icon"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginBottom="20dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/linearLayout4" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

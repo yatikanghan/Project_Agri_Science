@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.support.support">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="15dp"
+                android:gravity="center"
+                android:text="Professional"
+                android:textColor="#000"
+                android:textSize="22dp"
+                android:textStyle="bold" />
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/proffessional_manage_recycler"
+                android:layout_width="match_parent"
+                android:layout_margin="2dp"
+
+                android:layout_height="wrap_content" />
+
+            <com.facebook.shimmer.ShimmerFrameLayout
+                android:id="@+id/seller_request_shimmerview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginRight="15dp"
+                        android:layout_marginLeft="15dp"
+                        app:cardCornerRadius="10dp"
+                        android:elevation="100dp"
+                        android:id="@+id/seller_req_card"
+                        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#D8D4D4"
+                            android:padding="12dp">
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/contact_image"
+                                android:layout_width="80dp"
+                                android:layout_height="80dp"
+                                app:civ_border_width="3dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:src="#000"
+                                app:civ_border_color="#000"
+                                android:layout_marginLeft="5dp"/>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:gravity="center_vertical"
+                                android:layout_marginLeft="20dp"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:background="#000"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginRight="50dp"/>
+                                <TextView
+                                    android:layout_width="150dp"
+                                    android:layout_height="wrap_content"
+                                    android:background="#000"
+                                    android:layout_marginTop="13dp"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginRight="50dp"/>
+
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginRight="15dp"
+                        android:layout_marginLeft="15dp"
+                        app:cardCornerRadius="10dp"
+                        android:elevation="100dp"
+                        android:id="@+id/seller_req_card2"
+                        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#D8D4D4"
+                            android:padding="12dp">
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/contact_image2"
+                                android:layout_width="80dp"
+                                android:layout_height="80dp"
+                                app:civ_border_width="3dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:src="#000"
+                                app:civ_border_color="#000"
+                                android:layout_marginLeft="5dp"/>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:gravity="center_vertical"
+                                android:layout_marginLeft="20dp"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:background="#000"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginRight="50dp"/>
+                                <TextView
+                                    android:layout_width="150dp"
+                                    android:layout_height="wrap_content"
+                                    android:background="#000"
+                                    android:layout_marginTop="13dp"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginRight="50dp"/>
+
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginRight="15dp"
+                        android:layout_marginLeft="15dp"
+                        app:cardCornerRadius="10dp"
+                        android:elevation="100dp"
+                        android:id="@+id/seller_req_card3"
+                        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#D8D4D4"
+                            android:padding="12dp">
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/contact_image3"
+                                android:layout_width="80dp"
+                                android:layout_height="80dp"
+                                app:civ_border_width="3dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:src="#000"
+                                app:civ_border_color="#000"
+                                android:layout_marginLeft="5dp"/>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:gravity="center_vertical"
+                                android:layout_marginLeft="20dp"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:background="#000"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginRight="50dp"/>
+                                <TextView
+                                    android:layout_width="150dp"
+                                    android:layout_height="wrap_content"
+                                    android:background="#000"
+                                    android:layout_marginTop="13dp"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginRight="50dp"/>
+
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <TextView
+        android:id="@+id/txtdatanotavailable"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/nestedScrollView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

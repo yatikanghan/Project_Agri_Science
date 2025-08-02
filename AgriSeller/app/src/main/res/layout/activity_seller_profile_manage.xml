@@ -1,0 +1,834 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".seller_profile_manage">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/textView3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:fontFamily="@font/acme"
+                    android:gravity="center"
+                    android:text="Seller Profile"
+                    android:textColor="#020020"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.5"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/edit_profile_image"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_marginTop="32dp"
+                    android:src="@drawable/profile_icon"
+                    app:civ_border_width="3dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.553"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+                <TextView
+                    android:id="@+id/txtusername"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30dp"
+                    android:fontFamily="@font/acme"
+                    android:gravity="center"
+                    android:text="Store Name"
+                    android:textColor="#020020"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                    tools:layout_editor_absoluteX="0dp" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:orientation="vertical"
+                    app:layout_constraintTop_toBottomOf="@+id/txtusername">
+                    <View
+                        android:id="@+id/divider71"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="20dp"
+                        android:background="?android:attr/listDivider" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Personal Detail"
+                        android:gravity="center"
+                        android:textSize="18dp"
+                        android:textColor="#000"
+                        android:fontFamily="@font/acme"
+                        android:layout_margin="10dp"/>
+                    <View
+                        android:id="@+id/divider2"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginBottom="20dp"
+                        android:background="?android:attr/listDivider" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="center_vertical"
+                                    android:text="Seller Name :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    android:layout_marginTop="8dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <EditText
+                                    android:id="@+id/txtsellername"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:background="@drawable/input_black_border"
+                                    android:padding="10dp"
+                                    android:hint="seller name"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/err_sellername"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="*"
+                                android:visibility="invisible"
+                                android:textStyle="bold"
+                                android:textSize="20dp"
+                                android:textColor="#FF0000"/>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Mobile No :"
+                                    android:layout_marginTop="8dp"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <EditText
+                                    android:id="@+id/txtmobilenumber"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:hint="mobile number"
+                                    android:inputType="phone"
+                                    android:background="@drawable/input_black_border"
+                                    android:padding="10dp"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/err_mobilenumber"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="*"
+                                android:visibility="invisible"
+                                android:textStyle="bold"
+                                android:textSize="20dp"
+                                android:textColor="#FF0000"/>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Email :"
+                                    android:layout_marginTop="8dp"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtemailaddress"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:editable="false"
+                                    android:hint="mobile number"
+                                    android:inputType="textEmailAddress"
+                                    android:background="@drawable/input_black_border"
+                                    android:padding="10dp"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/err_emailaddress"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="*"
+                                android:visibility="invisible"
+                                android:textStyle="bold"
+                                android:textSize="20dp"
+                                android:textColor="#FF0000"/>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        android:layout_marginTop="5dp"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Address :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <EditText
+                                    android:id="@+id/txtaddress"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="100dp"
+                                    android:layout_marginRight="10dp"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:maxLines="4"
+                                    android:hint="Address"
+                                    android:background="@drawable/input_black_border"
+                                    android:padding="10dp"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/err_address"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="*"
+                                android:visibility="invisible"
+                                android:textStyle="bold"
+                                android:textSize="20dp"
+                                android:textColor="#FF0000"/>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        android:layout_marginTop="5dp"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Birth Date :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtdateofbirth"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Gender :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtgender"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Status :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtstatus"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <View
+                        android:id="@+id/divider7"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="20dp"
+                        android:background="?android:attr/listDivider" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Bank Detail"
+                        android:gravity="center"
+                        android:textSize="18dp"
+                        android:textColor="#000"
+                        android:layout_margin="10dp"
+                        android:fontFamily="@font/acme"/>
+
+                    <View
+                        android:id="@+id/divider5"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginBottom="20dp"
+                        android:background="?android:attr/listDivider" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="GST IN no. :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtgstnumber"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="13dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Bank name :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtbankname"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="13dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="Account no. :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtaccountnumber"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="10dp"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:inputType="numberDecimal"
+                                    android:maxLines="3"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="IFSC code :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtifsccode"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="10dp"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:maxLines="3"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="25dp"
+                        android:layout_marginRight="25dp"
+                        android:orientation="vertical"
+                        app:layout_constraintTop_toBottomOf="@+id/txtusername">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="5">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:text="UPI id. :"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2">
+
+                                <TextView
+                                    android:id="@+id/txtupiid"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="10dp"
+                                    android:fontFamily="@font/acme"
+                                    android:gravity="left"
+                                    android:maxLines="3"
+                                    android:textColor="#020020"
+                                    android:textSize="16dp"
+                                    app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                                    tools:layout_editor_absoluteX="0dp" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnsavedata"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:backgroundTint="#150039"
+                android:layout_marginTop="40dp"
+                app:cardCornerRadius="10dp"
+                android:layout_marginBottom="40dp"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="save"
+                    android:padding="10dp"
+                    android:gravity="center"
+                    android:layout_marginBottom="5dp"
+                    android:textColor="#fff"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/alata"
+                    android:textSize="18dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <Button
+                android:id="@+id/btnchangepass"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chage Password"
+                android:visibility="gone"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="20dp"/>
+
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Manage_profile_profile">
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constraintLayout3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/reg_background"
+                android:paddingTop="15dp"
+                android:paddingBottom="40dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/backbtn"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="3dp"
+                    android:src="@drawable/left_arrow_icon"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <TextView
+                    android:id="@+id/textView9"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/alata"
+                    android:gravity="center"
+                    android:text="Edit Profile"
+                    android:textColor="#fff"
+                    android:layout_marginTop="5dp"
+                    android:textSize="23dp"
+                    android:textStyle="bold"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:layout_editor_absoluteX="0dp" />
+
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp">
+
+                    <de.hdodenhof.circleimageview.CircleImageView
+                        android:id="@+id/edit_profile_image"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:layout_marginTop="30dp"
+                        app:civ_border_width="4dp"
+                        android:src="@drawable/proffessional_profile_icon"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+                    <TextView
+                        android:id="@+id/profile_username"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:fontFamily="@font/acme"
+                        android:gravity="center"
+                        android:text=""
+                        android:textColor="#020020"
+                        android:textSize="20dp"
+                        android:textStyle="bold"
+                        app:layout_constraintTop_toBottomOf="@+id/edit_profile_image"
+                        tools:layout_editor_absoluteX="0dp" />
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/profile_username">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="45dp"
+                            android:layout_marginRight="45dp"
+                            android:orientation="vertical"
+                            app:layout_constraintTop_toBottomOf="@+id/profile_username">
+
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginLeft="5dp"
+                                android:layout_marginTop="15dp"
+                                android:text="Your Name :"
+                                android:textSize="15dp" />
+
+                            <EditText
+                                android:id="@+id/txteditusername"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:background="@drawable/input_black_border_background"
+                                android:drawableLeft="@drawable/myperson_icon"
+                                android:drawablePadding="10dp"
+                                android:hint="Your Name"
+                                android:inputType="textEmailAddress"
+                                android:padding="9dp"
+                                android:textColor="#000"
+                                android:textSize="16dp" />
+                            <TextView
+                                android:id="@+id/err_name"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="* invalid input"
+                                android:textColor="#730000"
+                                android:visibility="invisible"
+                                android:textSize="13dp"/>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginLeft="5dp"
+                                android:layout_marginTop="10dp"
+                                android:text="Mobile Number :"
+                                android:textSize="15dp" />
+
+                            <EditText
+                                android:id="@+id/txteditmobile"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:background="@drawable/input_black_border_background"
+                                android:drawableLeft="@drawable/mycall_icon"
+                                android:drawablePadding="10dp"
+                                android:hint="Mobile Number"
+                                android:inputType="numberDecimal"
+                                android:padding="9dp"
+                                android:textColor="#000"
+                                android:textSize="16dp" />
+                            <TextView
+                                android:id="@+id/err_mobile"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="* invalid input"
+                                android:textColor="#730000"
+                                android:visibility="invisible"
+                                android:textSize="13dp"/>
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginLeft="5dp"
+                                android:layout_marginTop="10dp"
+                                android:text="UPI id (for refund purpose) :"
+                                android:textSize="15dp" />
+
+                            <EditText
+                                android:id="@+id/txteditupiid"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:background="@drawable/input_black_border_background"
+                                android:drawableLeft="@drawable/payment_icon"
+                                android:drawablePadding="10dp"
+                                android:hint="UPI"
+                                android:inputType="textEmailAddress"
+                                android:padding="9dp"
+                                android:textColor="#000"
+                                android:textSize="16dp" />
+                            <TextView
+                                android:id="@+id/errupi"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="* invalid input"
+                                android:textColor="#730000"
+                                android:visibility="invisible"
+                                android:textSize="13dp"/>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginLeft="5dp"
+                                android:layout_marginTop="10dp"
+                                android:text="Mobile Number :"
+                                android:textSize="15dp" />
+
+                            <EditText
+                                android:id="@+id/txteditaddress"
+                                android:layout_width="match_parent"
+                                android:layout_height="100dp"
+                                android:layout_marginTop="2dp"
+                                android:background="@drawable/input_black_border_background"
+                                android:drawablePadding="10dp"
+                                android:hint="Address..."
+                                android:gravity="start"
+                                android:inputType="text"
+                                android:maxLines="5"
+                                android:padding="9dp"
+                                android:textColor="#000"
+                                android:textSize="16dp" />
+                            <TextView
+                                android:id="@+id/err_address"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="* invalid input"
+                                android:textColor="#730000"
+                                android:visibility="invisible"
+                                android:textSize="13dp"/>
+
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <Button
+                    android:id="@+id/btnedit_save"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginRight="40dp"
+                    android:paddingLeft="30dp"
+                    android:layout_marginLeft="40dp"
+                    android:paddingTop="12dp"
+                    android:paddingRight="30dp"
+                    android:paddingBottom="12dp"
+                    android:layout_marginBottom="30dp"
+                    android:text="Save"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
+
